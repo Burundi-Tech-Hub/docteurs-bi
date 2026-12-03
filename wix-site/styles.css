@@ -144,3 +144,11 @@ html[lang="fr"] [lang="en"], html[lang="en"] [lang="fr"] { display: none !import
   .features { grid-template-columns: 1fr; }
   .dir-table th:last-child, .dir-table td:last-child { display: none; }
 }
+
+/* Le Burundi en chiffres */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0 10px; }
+.stat-tile { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-top: 3px solid var(--navy); }
+.stat-tile strong { font-size: 1.6rem; color: var(--navy); line-height: 1.1; }
+.stat-tile > span { font-size: .9rem; }
+.stat-tile small { color: var(--muted); font-size: .78rem; }
+.stat-source { color: var(--muted); font-size: .85rem; }

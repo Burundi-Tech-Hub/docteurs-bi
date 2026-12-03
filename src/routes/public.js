@@ -67,6 +67,7 @@ module.exports = function publicRoutes(db) {
       ORDER BY decided_at DESC, id DESC LIMIT 100`).all(...publicHealth.SPECIALTIES);
     res.render('public-health', {
       title: req.t('sp.title'),
+      healthStats: require('../health-stats'),
       items: publicHealth.newsItems(),
       current: all.filter((a) => activeIds.has(a.id)),
       past: all.filter((a) => !activeIds.has(a.id)).slice(0, 30),
