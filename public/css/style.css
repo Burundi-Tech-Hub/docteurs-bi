@@ -396,3 +396,11 @@ select { font: 500 1rem var(--font); color: var(--text); width: 100%; padding: 1
 .conf-card .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 8px; }
 @media (max-width: 600px) { .conf-card { grid-template-columns: 1fr; } }
 .brand-mark { display: block; height: auto; }
+
+/* Santé publique: "Le Burundi en chiffres" */
+.health-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 12px 0 8px; }
+.health-stat { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; margin: 0; text-decoration: none; color: inherit; border-top: 3px solid var(--navy, #1a2350); }
+.health-stat:hover { border-top-color: var(--red, #e63939); }
+.health-stat strong { font-size: 1.6rem; color: var(--navy, #1a2350); line-height: 1.1; }
+.health-stat span { font-size: .88rem; }
+.health-stat small { color: var(--muted); font-size: .78rem; }
